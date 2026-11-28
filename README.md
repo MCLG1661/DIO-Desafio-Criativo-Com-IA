@@ -5,7 +5,7 @@
 ![Santander](https://img.shields.io/badge/Santander-Primeiros%20Passos%20com%20IA-red)
 ![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
 
-## English overview
+## English Overview
 
 An educational prompt-engineering project from the DIO and Santander AI program. It demonstrates how to turn an everyday need into clear, contextual instructions for a generative AI tool.
 
