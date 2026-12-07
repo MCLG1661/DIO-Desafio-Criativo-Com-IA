@@ -3,7 +3,7 @@
 
 ![DIO](https://img.shields.io/badge/DIO-Desafio%20Criativo-blue)
 ![Santander](https://img.shields.io/badge/Santander-Primeiros%20Passos%20com%20IA-red)
-![Status](https://img.shields.io/badge/Status-Concluído-brightgreen)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
 
