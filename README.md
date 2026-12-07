@@ -1,8 +1,8 @@
 
 # 🎯 Desafio Criativo — Simplificando Tarefas e Ganhando Foco com IA
 
-![DIO](https://img.shields.io/badge/DIO-Desafio_Criativo-5A0FC8.svg?style=flat)
-![Santander](https://img.shields.io/badge/Santander-Primeiros_Passos_com_IA-EC0000.svg?style=flat)
+![DIO](docs/badges/dio.svg)
+![Santander](docs/badges/santander.svg)
 ![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 
 ## English Overview
