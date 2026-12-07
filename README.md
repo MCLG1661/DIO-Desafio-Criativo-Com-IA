@@ -3,7 +3,7 @@
 
 ![DIO](docs/badges/dio.svg)
 ![Santander](docs/badges/santander.svg)
-![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Status](docs/badges/status.svg)
 
 ## English Overview
 
